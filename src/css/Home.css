@@ -1,0 +1,15 @@
+
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+.home-img{
+    height: 300px;
+    width: 700px;
+    margin-top: 50px;
+    border-radius: 20px;
+}
+body{
+    background-color: rgb(186, 179, 56);
+}

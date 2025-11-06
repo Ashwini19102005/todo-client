@@ -1,0 +1,38 @@
+
+.header {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    background-color: #282727;
+    height: 100px;
+    padding-right: 400px;
+}
+
+.logo-cont {
+    display: flex;
+    align-items: left;
+}
+.logo {
+    height: 70px;
+    width: 150px;
+    margin: 0px;
+}
+a{
+    text-decoration: wavy;
+}
+
+.header-item li {
+    color:rgb(186, 179, 56);
+    list-style: none;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: large;
+}
+
+.header-item {
+    display: flex;
+    justify-content: right;
+    gap: 20px;
+    align-items: right;
+}
+
